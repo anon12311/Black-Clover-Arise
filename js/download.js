@@ -8,10 +8,10 @@
 
   const COPY = {
     en: {
-      eyebrow: "Supporter Early Access",
+      eyebrow: "Official Downloads",
       title: "Download Black Clover: Arise",
-      lead: "Updated 24/12/2026, 12:00 BRT. Pick Android APK or the PC Launcher below and follow the clean install steps.",
-      warn: "Early access notice: please do not share these links publicly before Dec 25.",
+      lead: "Updated 25/12/2026. Pick Android APK or the PC Launcher below and follow the clean install steps.",
+      warn: "",
       androidTitle: "Android APK",
       androidVer: "v10.3",
       androidMeta: "No root, no PC required · ~8 GB download · Keep 15 GB free",
@@ -43,10 +43,10 @@
       ],
     },
     pt: {
-      eyebrow: "Acesso Antecipado para Apoiadores",
+      eyebrow: "Downloads Oficiais",
       title: "Baixar Black Clover: Arise",
-      lead: "Atualizado em 24/12/2026, 12:00 BRT. Escolha o APK Android ou o Launcher de PC abaixo e siga os passos de instalação limpa.",
-      warn: "Aviso de",
+      lead: "Atualizado em 25/12/2026. Escolha o APK Android ou o Launcher de PC abaixo e siga os passos de instalação limpa.",
+      warn: "",
       androidTitle: "APK Android",
       androidVer: "v10.3",
       androidMeta: "Sem root e sem PC · ~8 GB na primeira execução · Deixe 15 GB livres",
@@ -78,9 +78,9 @@
       ],
     },
     fr: {
-      eyebrow: "Accès Anticipé Supporters",
+      eyebrow: "Téléchargements Officiels",
       title: "Télécharger Black Clover: Arise",
-      lead: "Mis à jour le 24/12/2026, 12:00 BRT. Choisissez l'APK Android ou le Launcher PC ci-dessous et suivez l'installation propre.",
+      lead: "Mis à jour le 25/12/2026. Choisissez l'APK Android ou le Launcher PC ci-dessous et suivez l'installation propre.",
       warn: "",
       androidTitle: "APK Android",
       androidVer: "v10.3",
@@ -113,10 +113,10 @@
       ],
     },
     es: {
-      eyebrow: "Acceso Anticipado para Supporters",
+      eyebrow: "Descargas Oficiales",
       title: "Descargar Black Clover: Arise",
-      lead: "Actualizado el 24/12/2026, 12:00 BRT. Elige el APK de Android o el Launcher de PC abajo y sigue la instalación limpia.",
-      warn: "Aviso de",
+      lead: "Actualizado el 25/12/2026. Elige el APK de Android o el Launcher de PC abajo y sigue la instalación limpia.",
+      warn: "",
       androidTitle: "APK Android",
       androidVer: "v10.3",
       androidMeta: "Sin root ni PC · ~8 GB al abrir · Deja 15 GB libres",
@@ -148,10 +148,10 @@
       ],
     },
     th: {
-      eyebrow: "ลิงก์ล่วงหน้าสำหรับผู้สนับสนุน",
+      eyebrow: "ดาวน์โหลดอย่างเป็นทางการ",
       title: "ดาวน์โหลด Black Clover: Arise",
-      lead: "อัปเดต 24/12/2026, 12:00 BRT เลือกไฟล์ Android APK หรือ PC Launcher ด้านล่างและทำตามขั้นตอนติดตั้งแบบสะอาด",
-      warn: "แจ้งเตือน: กรุณาอย่าแชร์ลิงก์เหล่านี้สู่สาธารณะก่อนวันที่ 25 ธ.ค.",
+      lead: "อัปเดต 25/12/2026 เลือกไฟล์ Android APK หรือ PC Launcher ด้านล่างและทำตามขั้นตอนติดตั้งแบบสะอาด",
+      warn: "",
       androidTitle: "Android APK",
       androidVer: "v10.3",
       androidMeta: "ไม่ต้องรูท ไม่ต้องใช้ PC · โหลดเพิ่ม ~8 GB · เหลือพื้นที่ 15 GB",
@@ -183,10 +183,10 @@
       ],
     },
     id: {
-      eyebrow: "Akses Awal Supporter",
+      eyebrow: "Unduhan Resmi",
       title: "Unduh Black Clover: Arise",
-      lead: "Diperbarui 24/12/2026, 12:00 BRT. Pilih Android APK atau PC Launcher di bawah dan ikuti langkah instalasi bersih.",
-      warn: "Peringatan",
+      lead: "Diperbarui 25/12/2026. Pilih Android APK atau PC Launcher di bawah dan ikuti langkah instalasi bersih.",
+      warn: "",
       androidTitle: "Android APK",
       androidVer: "v10.3",
       androidMeta: "Tanpa root, tanpa PC · ~8 GB unduhan · Sisakan 15 GB kosong",
@@ -218,10 +218,10 @@
       ],
     },
     sa: {
-      eyebrow: "وصول مبكر للداعمين",
+      eyebrow: "التحميلات الرسمية",
       title: "تحميل Black Clover: Arise",
-      lead: "آخر تحديث 24/12/2026 الساعة 12:00 BRT. اختر نسخة Android APK أو مشغّل PC بالأسفل واتبع خطوات التثبيت النظيف.",
-      warn: "تنبيه وصول مبكر: يرجى عدم مشاركة هذه الروابط علناً قبل 25 ديسمبر.",
+      lead: "آخر تحديث 25/12/2026. اختر نسخة Android APK أو مشغّل PC بالأسفل واتبع خطوات التثبيت النظيف.",
+      warn: "",
       androidTitle: "Android APK",
       androidVer: "v10.3",
       androidMeta: "بدون روت وبدون كمبيوتر · ~8 جيجابايت عند أول تشغيل · أبقِ 15 جيجابايت فارغة",
@@ -288,7 +288,6 @@
           <div class="eyebrow"><span class="eyebrow-dot"></span>${U.esc(c.eyebrow)}</div>
           <h1>${U.esc(c.title)}</h1>
           <p class="lead">${U.esc(c.lead)}</p>
-          <div class="dl-warn">${U.esc(c.warn)}</div>
         </div>
       </section>
       <section class="dl-grid">
