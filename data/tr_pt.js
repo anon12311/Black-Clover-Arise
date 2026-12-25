@@ -126,7 +126,7 @@ window.ARISE_TR.pt = {
   "Upon landing a CRIT, deals extra damage equal to {R0}% of ATK and MATK to all enemies with an <1:[Extra Attack]>.": "Ao acertar um CRIT, causa dano extra equivalente a {R0}% de ATK e MATK a todos os inimigos com um <1:[Ataque Extra]>.",
   "Summons a white hawk infused with Wind Magic, dealing damage to all enemies.": "Invoca um falcão branco imbuído com Magia de Vento, causando dano a todos os inimigos.",
   "For each [Debuff] present on an enemy, attacks after inflicting a {R0}% <2:[Increased DMG Taken]> debuff on them.": "Para cada [Debuff] presente em um inimigo, ataca após infligir um debuff de {R0}% de <2:[Aumento de Dano Recebido]> nele.",
-  "Inflicts a <2:[Reduced DEF Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "Inflige um debuff de <2:[Redução de DEF Lv. 1]> em todos os inimigos por <3:2 turno(s)>.",
+  "Inflicts a <2:[Reduced DEF Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "Inflige o debuff <2:[Redução de DEF Nv. 1]> em todos os inimigos por <3:2 turno(s)>.",
   "Creates a tornado of wind, dealing damage to all enemies.": "Cria um tornado de vento, causando dano a todos os inimigos.",
   "Inflicts an <2:[Incapacitate Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "Inflige um debuff de <2:[Incapacitar Lv. 1]> em todos os inimigos por <3:2 turno(s)>.",
   "{R0}<3:% chance> to inflict a <2:[Reduced CRIT RES Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "{R0}<3:% de chance> de infligir um debuff de <2:[Redução de CRIT RES Lv. 1]> em todos os inimigos por <3:2 turno(s)>.",
@@ -1178,5 +1178,9 @@ window.ARISE_TR.pt = {
   "Good Power anti-barrier tank with 1t Immunity and restored 100% S1 Taunt.": "Bom tanque Poder anti-barreira com Imunidade 1t e Provocação S1 100%.",
   "Strong Poison DoT stacker with bumped SP -1 chance for longer boss fights.": "Bom acumulador de Veneno com mais chance de PS -1 para lutas longas contra chefes.",
   "Safe Invulnerability tank with restored S2 CD 2t for hard stages.": "Tanque seguro com Invulnerabilidade e CD da S2 restaurado para 2t em fases difíceis.",
-  "Restored Freeze + +20%/Bleed Page for specific raids.": "Congelar restaurado + carta +20%/Sangramento para raids específicas."
+  "Restored Freeze + +20%/Bleed Page for specific raids.": "Congelar restaurado + carta +20%/Sangramento para raids específicas.",
+  "Inflicts continuous <2:[Burn]> damage on all other enemies for <3:2 turn(s)> (Page adds bonus Burn duration).": "Inflige dano contínuo de <2:[Queimadura]> em todos os outros inimigos por <3:2 turno(s)> (a Página aumenta a duração da Queimadura).",
+  "CD 2t, DMG 70->110%, 2t Burn main / 1t side (2t w/ Page)": "CD 2t, Dano 70->110%, Queimadura 2t principal / 1t lado (2t com Página)",
+  "S1/Ult buffs apply before damage; Ult held at 80->125%": "Buffs de S1/Ult aplicam antes do dano; Ult em 80->125%",
+  "Fixed to a single clean roll": "Corrigido para uma única rolagem limpa"
 };

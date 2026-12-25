@@ -126,7 +126,7 @@ window.ARISE_TR.id = {
   "Upon landing a CRIT, deals extra damage equal to {R0}% of ATK and MATK to all enemies with an <1:[Extra Attack]>.": "Saat mendaratkan CRIT, memberikan DMG tambahan sebesar {R0}% ATK dan MATK pada semua musuh dengan <1:[Serangan Tambahan]>.",
   "Summons a white hawk infused with Wind Magic, dealing damage to all enemies.": "Memanggil elang putih yang dialiri Sihir Angin, memberikan DMG pada semua musuh.",
   "For each [Debuff] present on an enemy, attacks after inflicting a {R0}% <2:[Increased DMG Taken]> debuff on them.": "Untuk setiap [Debuff] pada musuh, menyerang setelah memberikan debuff <2:[Peningkatan DMG Diterima]> sebesar {R0}% pada mereka.",
-  "Inflicts a <2:[Reduced DEF Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "Memberikan debuff <2:[Penurunan DEF Lv. 1]> pada semua musuh selama <3:2 giliran>.",
+  "Inflicts a <2:[Reduced DEF Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "Memberikan debuff <2:[Penurunan DEF Lv. 1]> ke semua musuh selama <3:2 giliran>.",
   "Creates a tornado of wind, dealing damage to all enemies.": "Menciptakan tornado angin, memberikan DMG pada semua musuh.",
   "Inflicts an <2:[Incapacitate Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "Memberikan debuff <2:[Incapacitate Lv. 1]> pada semua musuh selama <3:2 giliran>.",
   "{R0}<3:% chance> to inflict a <2:[Reduced CRIT RES Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "{R0}<3:% peluang> untuk memberikan debuff <2:[Penurunan CRIT RES Lv. 1]> pada semua musuh selama <3:2 giliran>.",
@@ -1178,5 +1178,9 @@ window.ARISE_TR.id = {
   "Good Power anti-barrier tank with 1t Immunity and restored 100% S1 Taunt.": "Tank Power anti-perisai bagus dengan Kekebalan 1t dan Taunt S1 100%.",
   "Strong Poison DoT stacker with bumped SP -1 chance for longer boss fights.": "Penumpuk Racun kuat dengan peluang SP -1 lebih tinggi untuk bos lama.",
   "Safe Invulnerability tank with restored S2 CD 2t for hard stages.": "Tank Kebal aman dengan CD S2 kembali ke 2t untuk stage sulit.",
-  "Restored Freeze + +20%/Bleed Page for specific raids.": "Beku kembali + kartu +20%/Pendarahan untuk raid tertentu."
+  "Restored Freeze + +20%/Bleed Page for specific raids.": "Beku kembali + kartu +20%/Pendarahan untuk raid tertentu.",
+  "Inflicts continuous <2:[Burn]> damage on all other enemies for <3:2 turn(s)> (Page adds bonus Burn duration).": "Memberikan damage berkelanjutan <2:[Terbakar]> ke semua musuh lain selama <3:2 giliran> (Kartu menambah durasi Terbakar).",
+  "CD 2t, DMG 70->110%, 2t Burn main / 1t side (2t w/ Page)": "CD 2t, DMG 70->110%, Terbakar 2t utama / 1t samping (2t dgn Kartu)",
+  "S1/Ult buffs apply before damage; Ult held at 80->125%": "Buff S1/Ult aktif sebelum damage; Ult tetap 80->125%",
+  "Fixed to a single clean roll": "Diperbaiki menjadi satu lemparan bersih"
 };

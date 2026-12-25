@@ -126,7 +126,7 @@ window.ARISE_TR.th = {
   "Upon landing a CRIT, deals extra damage equal to {R0}% of ATK and MATK to all enemies with an <1:[Extra Attack]>.": "เมื่อโจมตีติด CRIT จะสร้างดาเมจเพิ่มเติมเท่ากับ {R0}% ของ ATK และ MATK แก่ศัตรูทั้งหมดด้วยการ <1:[โจมตีเสริม]>",
   "Summons a white hawk infused with Wind Magic, dealing damage to all enemies.": "อัญเชิญเหยี่ยวขาวที่ผสานเวทลม สร้างดาเมจแก่ศัตรูทั้งหมด",
   "For each [Debuff] present on an enemy, attacks after inflicting a {R0}% <2:[Increased DMG Taken]> debuff on them.": "ต่อ [ดีบัฟ] แต่ละอย่างบนตัวศัตรู จะโจมตีหลังจากสร้างดีบัฟ <2:[เพิ่มดาเมจที่ได้รับ]> {R0}% ให้ศัตรู",
-  "Inflicts a <2:[Reduced DEF Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "สร้างดีบัฟ <2:[ลด DEF Lv. 1]> ให้ศัตรูทั้งหมด เป็นเวลา <3:2 เทิร์น>",
+  "Inflicts a <2:[Reduced DEF Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "ทำให้ศัตรูทั้งหมดติดดีบัฟ <2:[ลด DEF Lv. 1]> เป็นเวลา <3:2 เทิร์น>",
   "Creates a tornado of wind, dealing damage to all enemies.": "สร้างพายุทอร์นาโดสายลม สร้างดาเมจแก่ศัตรูทั้งหมด",
   "Inflicts an <2:[Incapacitate Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "สร้างดีบัฟ <2:[ไร้ความสามารถ Lv. 1]> ให้ศัตรูทั้งหมด เป็นเวลา <3:2 เทิร์น>",
   "{R0}<3:% chance> to inflict a <2:[Reduced CRIT RES Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "มีโอกาส {R0}<3:%> ที่จะสร้างดีบัฟ <2:[ลด CRIT RES Lv. 1]> ให้ศัตรูทั้งหมด เป็นเวลา <3:2 เทิร์น>",
@@ -1178,5 +1178,9 @@ window.ARISE_TR.th = {
   "Good Power anti-barrier tank with 1t Immunity and restored 100% S1 Taunt.": "แทงค์พลังกันบาเรียดี มีกันสถานะ 1 เทิร์นและคืนค่ายั่วยุ S1 100%",
   "Strong Poison DoT stacker with bumped SP -1 chance for longer boss fights.": "ตัวซ้อนพิษแรง พร้อมอัปโอกาสลด SP -1 เหมาะกับสู้บอสยาวๆ",
   "Safe Invulnerability tank with restored S2 CD 2t for hard stages.": "แทงค์อมตะปลอดภัย คืนค่า CD S2 เป็น 2 เทิร์นสำหรับด่านยาก",
-  "Restored Freeze + +20%/Bleed Page for specific raids.": "คืนค่าแช่แข็ง + การ์ด +20%/เลือดออกสำหรับเรดเฉพาะทาง"
+  "Restored Freeze + +20%/Bleed Page for specific raids.": "คืนค่าแช่แข็ง + การ์ด +20%/เลือดออกสำหรับเรดเฉพาะทาง",
+  "Inflicts continuous <2:[Burn]> damage on all other enemies for <3:2 turn(s)> (Page adds bonus Burn duration).": "สร้างความเสียหายต่อเนื่อง <2:[เผาไหม้]> แก่ศัตรูอื่นทั้งหมดเป็นเวลา <3:2 เทิร์น> (การ์ดเพิ่มระยะเวลาเผาไหม้)",
+  "CD 2t, DMG 70->110%, 2t Burn main / 1t side (2t w/ Page)": "CD 2 เทิร์น, ดาเมจ 70->110%, เผาไหม้หลัก 2t / ข้าง 1t (2t เมื่อใส่การ์ด)",
+  "S1/Ult buffs apply before damage; Ult held at 80->125%": "บัฟ S1/อัลติทำงานก่อนคำนวณดาเมจ; อัลติคงไว้ที่ 80->125%",
+  "Fixed to a single clean roll": "แก้ไขให้สุ่มครั้งเดียวอย่างถูกต้อง"
 };

@@ -126,7 +126,7 @@ window.ARISE_TR.fr = {
   "Upon landing a CRIT, deals extra damage equal to {R0}% of ATK and MATK to all enemies with an <1:[Extra Attack]>.": "Lors d'un coup CRIT, inflige des dégâts supplémentaires égaux à {R0}% de l'ATK et de la MATK à tous les ennemis avec une <1:[Attaque supplémentaire]>.",
   "Summons a white hawk infused with Wind Magic, dealing damage to all enemies.": "Invoque un faucon blanc imprégné de Magie du Vent, infligeant des dégâts à tous les ennemis.",
   "For each [Debuff] present on an enemy, attacks after inflicting a {R0}% <2:[Increased DMG Taken]> debuff on them.": "Pour chaque [Malus] présent sur un ennemi, attaque après lui avoir infligé un malus <2:[Dégâts subis augmentés]> de {R0}%.",
-  "Inflicts a <2:[Reduced DEF Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "Inflige un malus <2:[DEF réduite Lv. 1]> à tous les ennemis pendant <3:2 tour(s)>.",
+  "Inflicts a <2:[Reduced DEF Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "Inflige le débuff <2:[Réduction DÉF Nv. 1]> à tous les ennemis pendant <3:2 tour(s)>.",
   "Creates a tornado of wind, dealing damage to all enemies.": "Crée une tornade de vent, infligeant des dégâts à tous les ennemis.",
   "Inflicts an <2:[Incapacitate Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "Inflige un malus <2:[Incapacité Lv. 1]> à tous les ennemis pendant <3:2 tour(s)>.",
   "{R0}<3:% chance> to inflict a <2:[Reduced CRIT RES Lv. 1]> debuff on all enemies for <3:2 turn(s)>.": "{R0}<3:% de chance> d'infliger un malus <2:[CRIT RES réduite Lv. 1]> à tous les ennemis pendant <3:2 tour(s)>.",
@@ -1178,5 +1178,9 @@ window.ARISE_TR.fr = {
   "Good Power anti-barrier tank with 1t Immunity and restored 100% S1 Taunt.": "Bon tank Puissance anti-barrière avec Immunité 1t et Provoc. S1 100%.",
   "Strong Poison DoT stacker with bumped SP -1 chance for longer boss fights.": "Bon empileur de Poison avec chance PS -1 augmentée pour boss longs.",
   "Safe Invulnerability tank with restored S2 CD 2t for hard stages.": "Tank Invulnérabilité sûr avec CD S2 rétabli à 2t pour stages durs.",
-  "Restored Freeze + +20%/Bleed Page for specific raids.": "Gel rétabli + carte +20%/Saignement pour des raids spécifiques."
+  "Restored Freeze + +20%/Bleed Page for specific raids.": "Gel rétabli + carte +20%/Saignement pour des raids spécifiques.",
+  "Inflicts continuous <2:[Burn]> damage on all other enemies for <3:2 turn(s)> (Page adds bonus Burn duration).": "Inflige des dégâts continus de <2:[Brûlure]> à tous les autres ennemis pendant <3:2 tour(s)> (la Carte augmente la durée).",
+  "CD 2t, DMG 70->110%, 2t Burn main / 1t side (2t w/ Page)": "CD 2t, Dégâts 70->110%, Brûlure 2t cible / 1t côté (2t avec Carte)",
+  "S1/Ult buffs apply before damage; Ult held at 80->125%": "Les buffs S1/Ult s'appliquent avant les dégâts ; Ult à 80->125%",
+  "Fixed to a single clean roll": "Corrigé en un seul tirage propre"
 };
