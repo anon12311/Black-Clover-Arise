@@ -22,10 +22,25 @@
       <section class="pvp-grid">
         ${pvpRules.map((r, i) => {
           const lr = locRules[i] || r.en;
+          const isPartial = [1, 3, 4].includes(r.num);
+          const labels = {
+            en: [isPartial ? "Partially Live" : "Upcoming"],
+            pt: [isPartial ? "Parcialmente Ativa" : "Em Breve"],
+            fr: [isPartial ? "Partiellement Active" : "À Venir"],
+            es: [isPartial ? "Parcialmente Activa" : "Próximamente"],
+            th: [isPartial ? "ใช้งานบางส่วน" : "เร็วๆ นี้"],
+            id: [isPartial ? "Sebagian Aktif" : "Segera Hadir"],
+            sa: [isPartial ? "مفعّلة جزئياً" : "قريباً"],
+          };
+          const badgeTxt = (labels[I.getLang()] || labels.en)[0];
+          const badgeStyle = isPartial
+            ? "background:rgba(16,185,129,0.16);color:#6ee7b7;border:1px solid rgba(16,185,129,0.4);"
+            : "background:rgba(245,158,11,0.14);color:#fcd34d;border:1px solid rgba(245,158,11,0.35);";
           return `
             <article class="rule-card">
               <div class="rule-top">
                 <span class="rule-num">${U.esc(I.t("ruleLabel"))} #${r.num}</span>
+                <span style="font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;padding:3px 8px;border-radius:999px;${badgeStyle}">${U.esc(badgeTxt)}</span>
                 <span class="rule-stat">${U.esc(r.stat)}</span>
               </div>
               <h3>${U.esc(lr.title)}</h3>
