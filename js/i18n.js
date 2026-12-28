@@ -789,7 +789,7 @@
     if (loading[lang]) return loading[lang];
     loading[lang] = new Promise((resolve) => {
       const s = document.createElement("script");
-      s.src = `data/tr_${lang}.js`;
+      s.src = `data/tr_${lang}.js?v=20261228b`;
       s.async = true;
       s.onload = () => resolve();
       s.onerror = () => resolve();

@@ -79,10 +79,10 @@
     }
     return (fxObj.tokens || []).map((tok) => {
       if (typeof tok === "string") {
-        return esc(I.localizeTerm(tok));
+        return esc(I.tr(tok));
       }
       if (Array.isArray(tok)) {
-        const txt = esc(I.localizeTerm(tok[0]));
+        const txt = esc(I.tr(tok[0]));
         const kind = tok[1];
         if (kind === 1) return `<span class="kw-buff">${txt}</span>`;
         if (kind === 2) return `<span class="kw-debuff">${txt}</span>`;
