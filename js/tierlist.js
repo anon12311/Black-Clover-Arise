@@ -12,6 +12,7 @@
         ["yuno-swimsuit", "115 SPD opener with AoE Incapacitate Lv. 3 + guaranteed ST Silence (1t) and anti-heal Page."],
         ["william-vangeance", "Patch 1.1 winner: 120 SPD, CD 2t Counterattack (80->100%, updated Rule #2), guaranteed 15->25% Mobility + Fortify Lv. 2."],
         ["mars", "#1 frontline anchor: 1t team Debuff Immunity, Technique typing, restored S1 Taunt (35% PvP cap), and 70->90% S2 Stun."],
+        ["kahono-party", "Temple Trio star: Opening/Festival Aria (+60% PEN, +45% CRIT DMG, +15% DMG), CRIT Rate Lv. 4, Extend Buff, and SP +3 Page. Rule #5 caps Ult Mobility at 30%."],
       ],
       S: [
         ["noelle-silva-swimsuit", "Premier barrier/counter carry. Updated Rule #2 lets AoE trigger 1x Counterattack again, making her even scarier."],
@@ -19,6 +20,7 @@
         ["lotus-whomalt", "Restored Global Ult: SPD Reduction Lv. 2/3 + 50->60% Remove All Buffs + Incapacitate Lv. 2."],
         ["rill-boismortier", "Restored Incapacitate Lv. 3 + 40% Stun on Ult and strong 2t-CD AoE buff strip."],
         ["fana", "Free Selector star: 40k HP, >=80% passive, S2 DMG RES shred, and 1-stack Burn on Ult."],
+        ["kiato", "Temple Trio carry: 9,526 base ATK, guaranteed CRIT Ult at 2+ buffs, and buffed S1/Page/Awakening. Pairs insanely well with Party Kahono."],
       ],
       A: [
         ["leopold-vermillion", "Burn-stack rework (42k HP, 2t-CD AoE Burn, Ult burst + Block HP Recovery)."],
@@ -30,6 +32,7 @@
         ["fuegoleon-vermillion", "Patch 1.1 bump: 9,000 MATK + S1 60->100% Burn (1t) makes him a real Turn-1 Burn carry."],
         ["asta", "ST Barrier Removal + 50% Buff Strip on Ult + solid Taunt tank (Rule #3 caps S1 at 35%)."],
         ["sol-marron", "Power Status Ailment Immunity (1t) + S2 Barrier Removal + Enhanced Taunt."],
+        ["gifso", "Temple Trio buffer: Patch 1.2 gives CD 2t S2 (Total Defense + Fortify), 60->100% self-cleanse, and 25% Mobility. Ult still only cleanses Poison."],
       ],
       B: [
         ["yuno", "Good AoE crit DPS (8,800 MATK, 90->125% Ult), restored 30% DMG Dealt shred, 50% Turn-0 Silence."],
@@ -44,6 +47,7 @@
         ["vanessa-enoteca-swimsuit", "Patch 1.1 top DPS: works Day 1 with while-buffed DMG scaling + pre-attack Beach Prank + cleanse."],
         ["noelle-silva-swimsuit", "Carries hard stages with team Barriers, counter damage, and Page heal."],
         ["sally", "Best hypercarry buffer/extender in PvE with restored S2 CD 2t."],
+        ["kahono-party", "Top-tier offensive buffer for bosses & farming: Festival Aria (+60% PEN / +45% CRIT DMG / +15% DMG), CRIT Rate Lv. 4, and SP +3 Page."],
       ],
       S: [
         ["william-vangeance", "Patch 1.1 enabler: guaranteed 15->25% team Mobility, Fortify Lv. 2, and CD 2t Counterattack."],
@@ -54,6 +58,7 @@
         ["lotus-whomalt", "DEF/DMG RES/SPD shredder + AoE buff strip for tough bosses."],
         ["rill-boismortier", "AoE DEF Lv. 3 + Incapacitate Lv. 3 amps whole team's boss damage."],
         ["fuegoleon-vermillion", "Patch 1.1: 9,000 MATK + S1 Burn (1t) makes him a top Burn boss/wave partner."],
+        ["kiato", "High-ATK single-target/AoE carry with guaranteed CRIT Ult at 2+ buffs; shreds bosses alongside Party Kahono."],
       ],
       A: [
         ["yuno-swimsuit", "Great AoE debuffer (Incapacitate Lv. 3 + ATK shred + anti-heal Page)."],
@@ -68,18 +73,19 @@
         ["nozel-silva", "Strong Poison DoT stacker with bumped SP -1 chance for longer boss fights."],
         ["gueldre-poizot", "Safe Invulnerability tank with restored S2 CD 2t for hard stages."],
         ["heath-grice", "Restored Freeze + +20%/Bleed Page for specific raids."],
+        ["gifso", "Solid defensive support after Patch 1.2 CD 2t S2 (Total Defense + Fortify), though Ult cleanse is Poison-only."],
       ],
     },
   };
 
   const TEXT = {
-    en: { title: "SSR Tier List (Patch 1.1)", subPvp: "All 22 SSRs | 7 Global PvP Rules (updated Rule #2) | Click any mage for full kit", subPve: "All 22 SSRs | Story, Raids & Farming | Click any mage for full kit", pvp: "PvP (7 Rules)", pve: "PvE / Farming", copy: "Copy PNG", save: "Save PNG", hint: "Hover any unit for quick reasoning, or click to open their full kit page.", sel: "Selector (Fana / Vetto)", sum: "Summer Limited" },
-    pt: { title: "Tier List SSR (Patch 1.1)", subPvp: "Todos os 22 SSRs | 7 Regras PvP (Regra #2 atualizada) | Clique para ver o kit", subPve: "Todos os 22 SSRs | História, Raids e Farm | Clique para ver o kit", pvp: "PvP (7 Regras)", pve: "PvE / Farm", copy: "Copiar PNG", save: "Salvar PNG", hint: "Passe o mouse para ver o motivo ou clique para abrir o kit completo.", sel: "Seletor (Fana / Vetto)", sum: "Limitado de Verão" },
-    fr: { title: "Tier List SSR (Patch 1.1)", subPvp: "Les 22 SSR | 7 Règles PvP (Règle #2 à jour) | Clique pour voir le kit", subPve: "Les 22 SSR | Histoire, Raids & Farm | Clique pour voir le kit", pvp: "PvP (7 Règles)", pve: "PvE / Farm", copy: "Copier PNG", save: "Sauver PNG", hint: "Survole une unité pour voir la raison ou clique pour ouvrir sa fiche.", sel: "Sélecteur (Fana / Vetto)", sum: "Limité Été" },
-    es: { title: "Tier List SSR (Parche 1.1)", subPvp: "Los 22 SSR | 7 Reglas PvP (Regla #2 actualizada) | Haz clic para ver el kit", subPve: "Los 22 SSR | Historia, Raids y Farmeo | Haz clic para ver el kit", pvp: "PvP (7 Reglas)", pve: "PvE / Farmeo", copy: "Copiar PNG", save: "Guardar PNG", hint: "Pasa el cursor para ver el motivo o haz clic para abrir su ficha.", sel: "Selector (Fana / Vetto)", sum: "Limitado Verano" },
-    th: { title: "เทียร์ลิสต์ SSR (แพตช์ 1.1)", subPvp: "SSR ทั้ง 22 ตัว | กติกา PvP 7 ข้อ (อัปเดตกติกา #2) | คลิกเพื่อดูสกิลเต็ม", subPve: "SSR ทั้ง 22 ตัว | เนื้อเรื่อง เรด และฟาร์ม | คลิกเพื่อดูสกิลเต็ม", pvp: "PvP (7 กติกา)", pve: "PvE / ฟาร์ม", copy: "คัดลอก PNG", save: "บันทึก PNG", hint: "ชี้ที่ตัวละครเพื่อดูเหตุผล หรือคลิกเพื่อเปิดหน้าสกิลเต็ม", sel: "ตัวเลือก (Fana / Vetto)", sum: "ลิมิเต็ดซัมเมอร์" },
-    id: { title: "Tier List SSR (Patch 1.1)", subPvp: "Semua 22 SSR | 7 Aturan PvP (Aturan #2 terbaru) | Klik untuk lihat kit", subPve: "Semua 22 SSR | Cerita, Raid & Farming | Klik untuk lihat kit", pvp: "PvP (7 Aturan)", pve: "PvE / Farming", copy: "Salin PNG", save: "Simpan PNG", hint: "Arahkan kursor untuk alasan singkat atau klik untuk membuka halaman kit.", sel: "Selektor (Fana / Vetto)", sum: "Terbatas Musim Panas" },
-    sa: { title: "تصنيف SSR (تحديث 1.1)", subPvp: "جميع 22 SSR | 7 قواعد PvP (تحديث القاعدة #2) | اضغط لعرض المهارات", subPve: "جميع 22 SSR | القصة والغارات والتجميع | اضغط لعرض المهارات", pvp: "PvP (7 قواعد)", pve: "PvE / تجميع", copy: "نسخ PNG", save: "حفظ PNG", hint: "مرّر المؤشر لمعرفة السبب أو اضغط لفتح صفحة المهارات الكاملة.", sel: "المُختار (فانا / فيتو)", sum: "محدود الصيف" },
+    en: { title: "SSR Tier List (Patch 1.2)", subPvp: "All 25 SSRs | 7 Global PvP Rules (updated Rule #2) | Click any mage for full kit", subPve: "All 25 SSRs | Story, Raids & Farming | Click any mage for full kit", pvp: "PvP (7 Rules)", pve: "PvE / Farming", copy: "Copy PNG", save: "Save PNG", hint: "Hover any unit for quick reasoning, or click to open their full kit page.", sel: "Selector (Fana / Vetto)", sum: "Summer Limited" },
+    pt: { title: "Tier List SSR (Patch 1.2)", subPvp: "Todos os 25 SSRs | 7 Regras PvP (Regra #2 atualizada) | Clique para ver o kit", subPve: "Todos os 25 SSRs | História, Raids e Farm | Clique para ver o kit", pvp: "PvP (7 Regras)", pve: "PvE / Farm", copy: "Copiar PNG", save: "Salvar PNG", hint: "Passe o mouse para ver o motivo ou clique para abrir o kit completo.", sel: "Seletor (Fana / Vetto)", sum: "Limitado de Verão" },
+    fr: { title: "Tier List SSR (Patch 1.2)", subPvp: "Les 25 SSR | 7 Règles PvP (Règle #2 à jour) | Clique pour voir le kit", subPve: "Les 25 SSR | Histoire, Raids & Farm | Clique pour voir le kit", pvp: "PvP (7 Règles)", pve: "PvE / Farm", copy: "Copier PNG", save: "Sauver PNG", hint: "Survole une unité pour voir la raison ou clique pour ouvrir sa fiche.", sel: "Sélecteur (Fana / Vetto)", sum: "Limité Été" },
+    es: { title: "Tier List SSR (Parche 1.2)", subPvp: "Los 25 SSR | 7 Reglas PvP (Regla #2 actualizada) | Haz clic para ver el kit", subPve: "Los 25 SSR | Historia, Raids y Farmeo | Haz clic para ver el kit", pvp: "PvP (7 Reglas)", pve: "PvE / Farmeo", copy: "Copiar PNG", save: "Guardar PNG", hint: "Pasa el cursor para ver el motivo o haz clic para abrir su ficha.", sel: "Selector (Fana / Vetto)", sum: "Limitado Verano" },
+    th: { title: "เทียร์ลิสต์ SSR (แพตช์ 1.2)", subPvp: "SSR ทั้ง 25 ตัว | กติกา PvP 7 ข้อ (อัปเดตกติกา #2) | คลิกเพื่อดูสกิลเต็ม", subPve: "SSR ทั้ง 25 ตัว | เนื้อเรื่อง เรด และฟาร์ม | คลิกเพื่อดูสกิลเต็ม", pvp: "PvP (7 กติกา)", pve: "PvE / ฟาร์ม", copy: "คัดลอก PNG", save: "บันทึก PNG", hint: "ชี้ที่ตัวละครเพื่อดูเหตุผล หรือคลิกเพื่อเปิดหน้าสกิลเต็ม", sel: "ตัวเลือก (Fana / Vetto)", sum: "ลิมิเต็ดซัมเมอร์" },
+    id: { title: "Tier List SSR (Patch 1.2)", subPvp: "Semua 25 SSR | 7 Aturan PvP (Aturan #2 terbaru) | Klik untuk lihat kit", subPve: "Semua 25 SSR | Cerita, Raid & Farming | Klik untuk lihat kit", pvp: "PvP (7 Aturan)", pve: "PvE / Farming", copy: "Salin PNG", save: "Simpan PNG", hint: "Arahkan kursor untuk alasan singkat atau klik untuk membuka halaman kit.", sel: "Selektor (Fana / Vetto)", sum: "Terbatas Musim Panas" },
+    sa: { title: "تصنيف SSR (تحديث 1.2)", subPvp: "جميع 25 SSR | 7 قواعد PvP (تحديث القاعدة #2) | اضغط لعرض المهارات", subPve: "جميع 25 SSR | القصة والغارات والتجميع | اضغط لعرض المهارات", pvp: "PvP (7 قواعد)", pve: "PvE / تجميع", copy: "نسخ PNG", save: "حفظ PNG", hint: "مرّر المؤشر لمعرفة السبب أو اضغط لفتح صفحة المهارات الكاملة.", sel: "المُختار (فانا / فيتو)", sum: "محدود الصيف" },
   };
 
   let mode = "pvp";

@@ -3,19 +3,19 @@
   const I = window.ARISE_I18N;
   const U = window.ARISE_UI;
 
-  const APK_URL = "https://cdn.blackcloverarise.com/cn/apk/BlackCloverARISE-v10.3.apk";
-  const PC_URL = "https://cdn.blackcloverarise.com/cn/pc/BlackCloverARISE-PC-v20261224e.zip";
+  const APK_URL = "https://cdn.blackcloverarise.com/cn/apk/BlackCloverARISE-v10.8-1071.apk";
+  const PC_URL = "https://cdn.blackcloverarise.com/cn/pc/BlackCloverARISE-PC-v20261228.zip";
 
   const COPY = {
     en: {
       eyebrow: "Official Downloads",
       title: "Download Black Clover: Arise",
-      lead: "Updated 25/12/2026. Pick Android APK or the PC Launcher below and follow the clean install steps.",
+      lead: "Updated 28/12/2026. Pick Android APK or the PC Launcher below and follow the clean install steps.",
       warn: "",
       androidTitle: "Android APK",
-      androidVer: "v10.3",
+      androidVer: "v10.8",
       androidMeta: "No root, no PC required · ~8 GB download · Keep 15 GB free",
-      androidBtn: "Download Android APK (v10.3)",
+      androidBtn: "Download Android APK (v10.8)",
       androidStepsTitle: "Install Instructions",
       androidSteps: [
         "<b>Do a clean install:</b> if you have the old game, <b>uninstall it first</b>. Installing over it can cause errors.",
@@ -28,7 +28,7 @@
         "<b>\"Patch download error\" or lost connection?</b> Close the app completely and open it again. It keeps the files you already have.",
       ],
       pcTitle: "PC Launcher",
-      pcVer: "v20261224e",
+      pcVer: "v20261228",
       pcMeta: "MuMu Player 12 & LDPlayer 9",
       pcBtn: "Download PC Launcher (.zip)",
       pcStepsTitle: "Install Instructions",
@@ -45,12 +45,12 @@
     pt: {
       eyebrow: "Downloads Oficiais",
       title: "Baixar Black Clover: Arise",
-      lead: "Atualizado em 25/12/2026. Escolha o APK Android ou o Launcher de PC abaixo e siga os passos de instalação limpa.",
+      lead: "Atualizado em 28/12/2026. Escolha o APK Android ou o Launcher de PC abaixo e siga os passos de instalação limpa.",
       warn: "",
       androidTitle: "APK Android",
-      androidVer: "v10.3",
+      androidVer: "v10.8",
       androidMeta: "Sem root e sem PC · ~8 GB na primeira execução · Deixe 15 GB livres",
-      androidBtn: "Baixar APK Android (v10.3)",
+      androidBtn: "Baixar APK Android (v10.8)",
       androidStepsTitle: "Instruções de Instalação",
       androidSteps: [
         "<b>Faça uma instalação do zero:</b> se você tem o jogo antigo, <b>desinstale antes</b>. Instalar por cima pode dar erro.",
@@ -63,7 +63,7 @@
         "<b>\"Patch download error\" ou caiu a conexão?</b> Feche o app por completo e abra de novo. Ele aproveita o que já baixou.",
       ],
       pcTitle: "Launcher de PC",
-      pcVer: "v20261224e",
+      pcVer: "v20261228",
       pcMeta: "MuMu Player 12 e LDPlayer 9",
       pcBtn: "Baixar Launcher de PC (.zip)",
       pcStepsTitle: "Instruções de Instalação",
@@ -80,12 +80,12 @@
     fr: {
       eyebrow: "Téléchargements Officiels",
       title: "Télécharger Black Clover: Arise",
-      lead: "Mis à jour le 25/12/2026. Choisissez l'APK Android ou le Launcher PC ci-dessous et suivez l'installation propre.",
+      lead: "Mis à jour le 28/12/2026. Choisissez l'APK Android ou le Launcher PC ci-dessous et suivez l'installation propre.",
       warn: "",
       androidTitle: "APK Android",
-      androidVer: "v10.3",
+      androidVer: "v10.8",
       androidMeta: "Sans root ni PC · ~8 Go au lancement · 15 Go libres conseillés",
-      androidBtn: "Télécharger l'APK Android (v10.3)",
+      androidBtn: "Télécharger l'APK Android (v10.8)",
       androidStepsTitle: "Instructions d'installation",
       androidSteps: [
         "<b>Faites une installation propre :</b> si vous avez l'ancien jeu, <b>désinstallez-le d'abord</b>.",
@@ -98,7 +98,7 @@
         "<b>« Patch download error » ou perte de connexion ?</b> Fermez l'app complètement et rouvrez-la. Elle conserve les fichiers déjà téléchargés.",
       ],
       pcTitle: "Launcher PC",
-      pcVer: "v20261224e",
+      pcVer: "v20261228",
       pcMeta: "MuMu Player 12 & LDPlayer 9",
       pcBtn: "Télécharger le Launcher PC (.zip)",
       pcStepsTitle: "Instructions d'installation",
@@ -115,12 +115,12 @@
     es: {
       eyebrow: "Descargas Oficiales",
       title: "Descargar Black Clover: Arise",
-      lead: "Actualizado el 25/12/2026. Elige el APK de Android o el Launcher de PC abajo y sigue la instalación limpia.",
+      lead: "Actualizado el 28/12/2026. Elige el APK de Android o el Launcher de PC abajo y sigue la instalación limpia.",
       warn: "",
       androidTitle: "APK Android",
-      androidVer: "v10.3",
+      androidVer: "v10.8",
       androidMeta: "Sin root ni PC · ~8 GB al abrir · Deja 15 GB libres",
-      androidBtn: "Descargar APK Android (v10.3)",
+      androidBtn: "Descargar APK Android (v10.8)",
       androidStepsTitle: "Instrucciones de Instalación",
       androidSteps: [
         "<b>Haz una instalación limpia:</b> si tienes el juego antiguo, <b>desinstálalo primero</b>. Instalar encima puede causar errores.",
@@ -133,7 +133,7 @@
         "<b>¿\"Patch download error\" o se perdió la conexión?</b> Cierra la app por completo y ábrela de nuevo. Conserva lo ya descargado.",
       ],
       pcTitle: "Launcher de PC",
-      pcVer: "v20261224e",
+      pcVer: "v20261228",
       pcMeta: "MuMu Player 12 y LDPlayer 9",
       pcBtn: "Descargar Launcher de PC (.zip)",
       pcStepsTitle: "Instrucciones de Instalación",
@@ -150,12 +150,12 @@
     th: {
       eyebrow: "ดาวน์โหลดอย่างเป็นทางการ",
       title: "ดาวน์โหลด Black Clover: Arise",
-      lead: "อัปเดต 25/12/2026 เลือกไฟล์ Android APK หรือ PC Launcher ด้านล่างและทำตามขั้นตอนติดตั้งแบบสะอาด",
+      lead: "อัปเดต 28/12/2026 เลือกไฟล์ Android APK หรือ PC Launcher ด้านล่างและทำตามขั้นตอนติดตั้งแบบสะอาด",
       warn: "",
       androidTitle: "Android APK",
-      androidVer: "v10.3",
+      androidVer: "v10.8",
       androidMeta: "ไม่ต้องรูท ไม่ต้องใช้ PC · โหลดเพิ่ม ~8 GB · เหลือพื้นที่ 15 GB",
-      androidBtn: "ดาวน์โหลด Android APK (v10.3)",
+      androidBtn: "ดาวน์โหลด Android APK (v10.8)",
       androidStepsTitle: "วิธีติดตั้ง",
       androidSteps: [
         "<b>ติดตั้งใหม่แบบสะอาด:</b> หากมีเกมเก่าอยู่ให้ <b>ถอนการติดตั้งก่อน</b> การลงทับอาจทำให้เกิดข้อผิดพลาด",
@@ -168,7 +168,7 @@
         "<b>ขึ้น \"Patch download error\" หรือเน็ตหลุด?</b> ปิดแอปให้สนิทแล้วเปิดใหม่ ไฟล์ที่โหลดไปแล้วจะยังอยู่",
       ],
       pcTitle: "PC Launcher",
-      pcVer: "v20261224e",
+      pcVer: "v20261228",
       pcMeta: "MuMu Player 12 และ LDPlayer 9",
       pcBtn: "ดาวน์โหลด PC Launcher (.zip)",
       pcStepsTitle: "วิธีติดตั้ง",
@@ -185,12 +185,12 @@
     id: {
       eyebrow: "Unduhan Resmi",
       title: "Unduh Black Clover: Arise",
-      lead: "Diperbarui 25/12/2026. Pilih Android APK atau PC Launcher di bawah dan ikuti langkah instalasi bersih.",
+      lead: "Diperbarui 28/12/2026. Pilih Android APK atau PC Launcher di bawah dan ikuti langkah instalasi bersih.",
       warn: "",
       androidTitle: "Android APK",
-      androidVer: "v10.3",
+      androidVer: "v10.8",
       androidMeta: "Tanpa root, tanpa PC · ~8 GB unduhan · Sisakan 15 GB kosong",
-      androidBtn: "Unduh Android APK (v10.3)",
+      androidBtn: "Unduh Android APK (v10.8)",
       androidStepsTitle: "Langkah Instalasi",
       androidSteps: [
         "<b>Instal bersih:</b> jika ada game versi lama, <b>uninstall dulu</b>. Menimpa instalasi lama bisa menyebabkan error.",
@@ -203,7 +203,7 @@
         "<b>\"Patch download error\" atau koneksi terputus?</b> Tutup paksa aplikasi lalu buka kembali. File yang sudah diunduh tetap tersimpan.",
       ],
       pcTitle: "PC Launcher",
-      pcVer: "v20261224e",
+      pcVer: "v20261228",
       pcMeta: "MuMu Player 12 & LDPlayer 9",
       pcBtn: "Unduh PC Launcher (.zip)",
       pcStepsTitle: "Langkah Instalasi",
@@ -220,12 +220,12 @@
     sa: {
       eyebrow: "التحميلات الرسمية",
       title: "تحميل Black Clover: Arise",
-      lead: "آخر تحديث 25/12/2026. اختر نسخة Android APK أو مشغّل PC بالأسفل واتبع خطوات التثبيت النظيف.",
+      lead: "آخر تحديث 28/12/2026. اختر نسخة Android APK أو مشغّل PC بالأسفل واتبع خطوات التثبيت النظيف.",
       warn: "",
       androidTitle: "Android APK",
-      androidVer: "v10.3",
+      androidVer: "v10.8",
       androidMeta: "بدون روت وبدون كمبيوتر · ~8 جيجابايت عند أول تشغيل · أبقِ 15 جيجابايت فارغة",
-      androidBtn: "تحميل Android APK (v10.3)",
+      androidBtn: "تحميل Android APK (v10.8)",
       androidStepsTitle: "خطوات التثبيت",
       androidSteps: [
         "<b>قم بتثبيت نظيف:</b> إذا كانت لديك النسخة القديمة، <b>احذفها أولاً</b> لأن التثبيت فوقها قد يسبب أخطاء.",
@@ -238,7 +238,7 @@
         "<b>هل ظهر \"Patch download error\" أو انقطع الاتصال؟</b> أغلق التطبيق بالكامل وأعد فتحه، وسيحتفظ بالملفات المحمّلة.",
       ],
       pcTitle: "مشغّل PC",
-      pcVer: "v20261224e",
+      pcVer: "v20261228",
       pcMeta: "MuMu Player 12 و LDPlayer 9",
       pcBtn: "تحميل مشغّل PC (.zip)",
       pcStepsTitle: "خطوات التثبيت",
