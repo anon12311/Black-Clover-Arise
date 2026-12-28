@@ -109,14 +109,16 @@
     header.className = "topbar";
     header.innerHTML = `
       <div class="wrap topbar-inner">
-        <a href="${esc(I.href("index.html"))}" class="brand">
-          <img src="images/arise-icon.webp" alt="Black Clover: Arise" class="brand-icon">
-          <div class="brand-text">
-            <span class="brand-title">Black Clover: Arise</span>
-            <span class="brand-sub" data-i18n="brandSub">${esc(I.t("brandSub"))}</span>
-          </div>
-        </a>
-        <span class="brand-by" style="margin-left:10px;font-size:12px;font-weight:600;color:var(--muted,#9e9b90);letter-spacing:0.03em;white-space:nowrap;align-self:center;border-left:1px solid rgba(255,255,255,0.12);padding-left:10px;">by traitor</span>
+        <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+          <a href="${esc(I.href("index.html"))}" class="brand">
+            <img src="images/arise-icon.webp" alt="Black Clover: Arise" class="brand-icon">
+            <div class="brand-text">
+              <span class="brand-title">Black Clover: Arise</span>
+              <span class="brand-sub" data-i18n="brandSub">${esc(I.t("brandSub"))}</span>
+            </div>
+          </a>
+          <span class="brand-by" style="font-size:11.5px;font-weight:600;color:var(--muted,#9e9b90);letter-spacing:0.04em;white-space:nowrap;border-left:1px solid rgba(255,255,255,0.16);padding-left:12px;line-height:1.2;">by traitor</span>
+        </div>
         <nav class="nav-links" aria-label="Main">
           <a href="${esc(I.href("index.html"))}" class="nav-link${activePage === "mages" ? " active" : ""}">${esc(I.t("navMages"))}</a>
           <a href="${esc(I.href("tierlist.html"))}" class="nav-link${activePage === "tierlist" ? " active" : ""}">${esc(I.t("navTierlist"))}</a>
