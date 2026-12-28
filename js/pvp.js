@@ -22,20 +22,17 @@
       <section class="pvp-grid">
         ${pvpRules.map((r, i) => {
           const lr = locRules[i] || r.en;
-          const isPartial = [1, 3, 4].includes(r.num);
           const labels = {
-            en: [isPartial ? "Partially Live" : "Upcoming"],
-            pt: [isPartial ? "Parcialmente Ativa" : "Em Breve"],
-            fr: [isPartial ? "Partiellement Active" : "À Venir"],
-            es: [isPartial ? "Parcialmente Activa" : "Próximamente"],
-            th: [isPartial ? "ใช้งานบางส่วน" : "เร็วๆ นี้"],
-            id: [isPartial ? "Sebagian Aktif" : "Segera Hadir"],
-            sa: [isPartial ? "مفعّلة جزئياً" : "قريباً"],
+            en: "Live",
+            pt: "Ativa",
+            fr: "Active",
+            es: "Activa",
+            th: "เปิดใช้งานแล้ว",
+            id: "Aktif",
+            sa: "مفعّلة",
           };
-          const badgeTxt = (labels[I.getLang()] || labels.en)[0];
-          const badgeStyle = isPartial
-            ? "background:rgba(16,185,129,0.16);color:#6ee7b7;border:1px solid rgba(16,185,129,0.4);"
-            : "background:rgba(245,158,11,0.14);color:#fcd34d;border:1px solid rgba(245,158,11,0.35);";
+          const badgeTxt = labels[I.getLang()] || labels.en;
+          const badgeStyle = "background:rgba(16,185,129,0.16);color:#6ee7b7;border:1px solid rgba(16,185,129,0.4);";
           return `
             <article class="rule-card">
               <div class="rule-top">
