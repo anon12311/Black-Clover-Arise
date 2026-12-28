@@ -28,13 +28,13 @@
         ["jack-the-ripper", "ST tank-buster with restored +50% Page II DMG Dealt, Extra Turn combo, and anti-heal vs Bleed."],
         ["charlotte-roselei", "Fast DEF shred + Mark + 20% anti-heal on Marked enemies."],
         ["valtos", "120 SPD Mobility engine (Rule #5 caps PvP push at 30%/skill) + 2-star Taunt Immunity."],
-        ["sally", "Patch 1.1 bump: S2 CD restored to 2t (keeps Extend Buff 1t + Rule #6)."],
         ["fuegoleon-vermillion", "Patch 1.1 bump: 9,000 MATK + S1 60->100% Burn (1t) makes him a real Turn-1 Burn carry."],
-        ["asta", "ST Barrier Removal + 50% Buff Strip on Ult + solid Taunt tank (Rule #3 caps S1 at 35%)."],
-        ["sol-marron", "Power Status Ailment Immunity (1t) + S2 Barrier Removal + Enhanced Taunt."],
         ["gifso", "Temple Trio buffer: Patch 1.2 gives CD 2t S2 (Total Defense + Fortify), 60->100% self-cleanse, and 25% Mobility. Ult still only cleanses Poison."],
       ],
       B: [
+        ["sally", "Patch 1.1 bump: S2 CD restored to 2t (keeps Extend Buff 1t + Rule #6)."],
+        ["asta", "ST Barrier Removal + 50% Buff Strip on Ult + solid Taunt tank (Rule #3 caps S1 at 35%)."],
+        ["sol-marron", "Power Status Ailment Immunity (1t) + S2 Barrier Removal + Enhanced Taunt."],
         ["yuno", "Good AoE crit DPS (8,800 MATK, 90->125% Ult), restored 30% DMG Dealt shred, 50% Turn-0 Silence."],
         ["gueldre-poizot", "Invulnerability protect tank with restored S2 CD 2t (Rule #6 blocks consecutive/extended Invuln)."],
         ["heath-grice", "Restored 60->100% Freeze + bumped +20%/Bleed Page (max +60%); still checked by Turn-1 Immunity."],
@@ -46,10 +46,10 @@
         ["fana", "Free Selector PvE queen: AoE Burn/DMG RES shred, 40k HP, self-Lifesteal even without Page."],
         ["vanessa-enoteca-swimsuit", "Patch 1.1 top DPS: works Day 1 with while-buffed DMG scaling + pre-attack Beach Prank + cleanse."],
         ["noelle-silva-swimsuit", "Carries hard stages with team Barriers, counter damage, and Page heal."],
-        ["sally", "Best hypercarry buffer/extender in PvE with restored S2 CD 2t."],
         ["kahono-party", "Top-tier offensive buffer for bosses & farming: Festival Aria (+60% PEN / +45% CRIT DMG / +15% DMG), CRIT Rate Lv. 4, and SP +3 Page."],
       ],
       S: [
+        ["sally", "Best hypercarry buffer/extender in PvE with restored S2 CD 2t."],
         ["william-vangeance", "Patch 1.1 enabler: guaranteed 15->25% team Mobility, Fortify Lv. 2, and CD 2t Counterattack."],
         ["leopold-vermillion", "Fast AoE Burn farming with 2t-CD S2, huge self-Lifesteal, and Ult nuke."],
         ["yuno", "High MATK AoE wave clearer with crit Extra Attacks and restored 30% ATK-down passive."],
@@ -89,6 +89,11 @@
   };
 
   let mode = "pvp";
+
+  const MOVED = {
+    pvp: { "kahono-party": "NEW", "kiato": "NEW", "gifso": "NEW", "sally": "↓", "asta": "↓", "sol-marron": "↓" },
+    pve: { "kahono-party": "NEW", "kiato": "NEW", "gifso": "NEW", "sally": "↓" },
+  };
 
   function tx() {
     return TEXT[I.getLang()] || TEXT.en;
@@ -261,8 +266,15 @@
               ${tiers[tier].map(([slug, why]) => {
                 const u = BY_SLUG[slug];
                 if (!u) return "";
-                const ptag = u.pool === "selector" ? '<span class="tl-ptag selector">SEL</span>'
-                           : u.pool === "summer" ? '<span class="tl-ptag summer">SUM</span>' : "";
+                const mv = (MOVED[mode] && MOVED[mode][slug]) || "";
+                const mvStyle = mv === "NEW"
+                  ? "background:#10b981;color:#052e16"
+                  : mv === "↑" ? "background:#38bdf8;color:#082f49"
+                  : "background:#ef4444;color:#fff";
+                const ptag = mv
+                  ? `<span class="tl-ptag" style="${mvStyle}">${mv}</span>`
+                  : u.pool === "selector" ? '<span class="tl-ptag selector">SEL</span>'
+                  : u.pool === "summer" ? '<span class="tl-ptag summer">SUM</span>' : "";
                 const label = u.pool === "summer" ? `${u.name} (SS)` : u.name;
                 const localizedRole = I.t(`role_${u.role}`) !== `role_${u.role}` ? I.t(`role_${u.role}`) : u.role;
                 const whyText = `${u.name} (${I.t(`el_${u.element}`)} ${localizedRole}): ${I.tr(why)}`;
